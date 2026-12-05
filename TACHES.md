@@ -19,6 +19,11 @@ Cocher une case : remplacer `[ ]` par `[x]`, puis commit (ex. `T09 : horloge sta
 - [ ] **T07b** Bibliographie complète, demandée pour S2
   - Fait : 9 références à la fin du notebook.
   - Reste : vérifier les références [2], [6], [8] et [9] dans les sources.
+- [ ] **T07c** Compléter la description physique du sujet (§ 1.1 Métrique de Schwarzschild)
+  - Expliquer ce qu'est une métrique.
+  - Partir du déplacement élémentaire en coordonnées polaires.
+  - Expliquer le passage de dl à ds.
+  - Expliquer les différents paramètres de l'équation.
 - [ ] **T08** Fonction RK4 générique, testée sur un oscillateur harmonique (§ 2.1, cellule `TODO`)
 - [ ] **T09** Horloge statique : dτ/dt en fonction de r/M (§ 3, cellule `TODO`)
 - [x] **T10** Orbite circulaire (r = 6,5M à 50M), comparaison à l'analytique (§ 4)
