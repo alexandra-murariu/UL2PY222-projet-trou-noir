@@ -27,18 +27,20 @@ Cocher une case : remplacer `[ ]` par `[x]`, puis commit (ex. `T09 : horloge sta
 - [ ] **T08** Fonction RK4 générique, testée sur un oscillateur harmonique (§ 2.1, cellule `TODO`)
 - [ ] **T09** Horloge statique : dτ/dt en fonction de r/M (§ 3, cellule `TODO`)
 - [x] **T10** Orbite circulaire (r = 6,5M à 50M), comparaison à l'analytique (§ 4)
-- [ ] **T11** Validation : conservation de E et L, convergence en h⁴ (§ 8, cellule `TODO`)
-- [ ] **T12** Réunion S2 : point d'avancement
+- [x] **T11** Validation : conservation de E et L, convergence en h⁴ (§ 8)
+  - Fait : E conservé à < 10⁻¹² (orbite circulaire, orbite elliptique, chute libre) ; pente 4 sur l'orbite elliptique et sur la chute libre (§ 5.2).
+  - Note : l'orbite exactement circulaire ne permet pas de mesurer la convergence (RK4 la reproduit exactement) ; on utilise une orbite elliptique.
+- [x] **T12** Réunion S2 : point d'avancement
 
 ## S3 — Chute libre, Interstellar, GPS
 
 - [ ] **T12b** Terminer les tâches de S2 encore en cours
-- [ ] **T13** Chute libre radiale : τ vs t jusqu'à l'horizon (§ 5)
+- [x] **T13** Chute libre radiale : τ vs t jusqu'à l'horizon (§ 5)
   - Fait : prototype pour r₀ = 10M (S1).
-  - Reste : plusieurs r₀, effet de ε et de h (cellule `TODO`).
-- [ ] **T14** Interstellar : facteur maximal en orbite stable vs 61 000 (§ 6)
+  - Fait : pas proportionnel à r − 2M près de l'horizon (le dernier pas sautait sous r = 2M) ; plusieurs r₀ de 3M à 50M (§ 5.1) ; convergence en h⁴ (§ 5.2) ; effet de ε, t ≈ −2M ln ε (§ 5.3).
+- [x] **T14** Interstellar : facteur maximal en orbite stable vs 61 000 (§ 6)
   - Fait : calcul du facteur du film et du plafond √2 (S1).
-  - Reste : figure comparative et conclusion (cellule `TODO`).
+  - Fait : figure dt/dτ (statique, orbite, chute libre) et conclusion (§ 6.1) : 61 000 seulement à ≈ 80 m de l'horizon de Gargantua, en statique.
 - [ ] **T15** Application à la Terre : avance des horloges GPS (§ 7)
   - Fait : calcul de l'avance (+38,5 µs/jour).
   - Reste : figure de l'avance en fonction de l'altitude (cellule `TODO`).
